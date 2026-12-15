@@ -1,0 +1,31 @@
+{
+  "task": "Task 12 - Deploy App with VM Extension",
+  "status": "completed",
+  "deployment": {
+    "location": "denmarkeast",
+    "installer": "install-app.sh",
+    "extension": "CustomScript",
+    "virtualMachine": "matebox",
+    "publicIp": "9.205.159.238",
+    "dnsName": "matetask505905.denmarkeast.cloudapp.azure.com",
+    "resourceGroup": "mate-azure-task-12"
+  },
+  "application": {
+    "port": 8080,
+    "httpStatus": 200,
+    "dependenciesInstalled": true
+  },
+  "validation": {
+    "allTestsPassed": true,
+    "result": "passed",
+    "script": "scripts/validate-artifacts.ps1"
+  },
+  "cleanup": {
+    "resourceGroupDeleted": true
+  },
+  "commits": [
+    "b79f038",
+    "25b0ae7",
+    "7b7639e"
+  ]
+}
