@@ -66,7 +66,7 @@ New-AzVm `
 # ↓↓↓ Write your code here ↓↓↓
 $settings = @{
     fileUris = @(
-        "https://raw.githubusercontent.com/tapochol/azure_task_12_deploy_app_with_vm_extention/develop/install-app.sh"
+        "https://raw.githubusercontent.com/tapochol/azure_task_12_deploy_app_with_vm_extention/main/install-app.sh"
     )
     commandToExecute = "bash install-app.sh"
 }
